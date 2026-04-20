@@ -1,0 +1,5 @@
+{
+    "powerquery.client.additionalSymbolsDirectories": [
+        "c:/laragon/www/projek CRUD AUTH/.vscode/excel-pq-symbols"
+    ]
+}
